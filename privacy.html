@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Privacy Policy — tessbuild</title>
+  <title>Privacy Policy &amp; App Directory — tessbuild</title>
   <meta name="description" content="Privacy policy for tessbuild apps, including TessPocket local financial records, optional synchronization, backups and recovery." />
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=DM+Mono:wght@300;400;500&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
   <style>
@@ -245,8 +245,9 @@
       .contact-box { padding: 20px 24px; }
     }
   </style>
+  <link rel="stylesheet" href="/assets/legal.css" />
 </head>
-<body>
+<body class="legal-page legal-dark">
 
   <div class="wrap">
     <nav>
@@ -259,93 +260,89 @@
     <div class="wrap">
       <div class="page-eyebrow">Legal</div>
       <h1 class="page-title">Privacy Policy</h1>
-      <div class="page-meta">Last updated: December 26, 2026</div>
-      <div class="apps-covered">
-        <span class="app-tag">Calma</span>
-        <span class="app-tag">DeskFit AI</span>
-        <span class="app-tag">StackReady</span>
-        <span class="app-tag">TessPocket</span>
-      </div>
+      <div class="page-meta">Last updated: January 1, 2027</div>
+      <div class="apps-covered"><a class="app-tag" href="#directory">All eight applications</a></div>
     </div>
   </section>
 
-  <div class="content">
-    <div class="wrap">
-
-      <div class="section">
-        <h2 class="section-title">Overview</h2>
-        <p>tessbuild builds small, focused iOS apps. This general policy applies to the on-device apps described below, including Calma, DeskFit AI, StackReady, and TessPocket. App-specific policies linked from other product pages continue to apply to those products.</p>
-        <p>The short version: we collect as little data as possible, we don't sell your data, and we don't share it with advertisers.</p>
-      </div>
-
-      <div class="section">
-        <h2 class="section-title">Information We Collect</h2>
-        <p>Our apps are designed to work primarily on-device. Depending on the app, we may collect:</p>
-        <ul>
-          <li><strong style="color: var(--text); font-weight: 500;">Data you enter directly</strong> — such as mood logs, workout preferences, or interview practice responses. This data is stored locally on your device and is not transmitted to our servers.</li>
-          <li><strong style="color: var(--text); font-weight: 500;">AI-generated content requests</strong> — apps that use AI features (DeskFit AI, StackReady, Calma) send your input to the Claude API (Anthropic) to generate responses. This data is processed by Anthropic and subject to their privacy policy.</li>
-          <li><strong style="color: var(--text); font-weight: 500;">Purchase information</strong> — if you make an in-app purchase, the transaction is handled entirely by Apple via StoreKit. We do not receive your payment details.</li>
-        </ul>
-      </div>
-
-      <div class="section">
-        <h2 class="section-title">Information We Do Not Collect</h2>
-        <ul>
-          <li>We do not require account creation or login</li>
-          <li>Our apps do not require your name, email, or contact information. If you email support, we receive the contact details and information you choose to send</li>
-          <li>We do not use advertising SDKs or track you across apps</li>
-          <li>We do not sell or share your data with third parties for marketing</li>
-          <li>We do not use analytics tools that track individual behavior</li>
-        </ul>
-      </div>
-
-      <div class="section">
-        <h2 class="section-title">Third-Party Services</h2>
-        <p>Some of our apps integrate with the following third-party services. The AI and purchase disclosures below do not describe TessPocket:</p>
-        <ul>
-          <li><strong style="color: var(--text); font-weight: 500;">Anthropic (Claude API)</strong> — used to generate AI responses in DeskFit AI, StackReady, and Calma. Input you provide to AI features is sent to Anthropic's servers. See <a href="https://www.anthropic.com/privacy" target="_blank" rel="noopener" style="color: var(--text); text-decoration: underline; text-decoration-color: var(--border2);">Anthropic's Privacy Policy</a>.</li>
-          <li><strong style="color: var(--text); font-weight: 500;">Apple App Store / StoreKit</strong> — handles all in-app purchases and subscriptions. We do not process payments directly.</li>
-        </ul>
-      </div>
-
-      <div class="section">
-        <h2 class="section-title">Data Storage & Security</h2>
-        <p>The previously described apps use local iOS system storage (SwiftData / UserDefaults) for their local records; their AI-service disclosures above still apply. TessPocket uses a separate encrypted local financial vault, as described below. We do not operate a TessPocket cloud financial-data service.</p>
-        <p>Removing an app removes its app-container data. Exported files, backups, synchronized copies, system backups or retained Keychain items may remain separately; uninstalling is not a guarantee that every copy has been erased.</p>
-      </div>
-
+  <main class="content"><div class="wrap">
+<section class="section">
+<h2 class="section-title">Who operates tessbuild</h2>
+<p>tessbuild is the independent app studio operated by Tesfaye Chru, the developer identified on our App Store listings. Contact <a href="mailto:support@tessbuild.com">support@tessbuild.com</a> for support or privacy requests. Individual applications handle information differently; this shared overview does not apply the AI apps’ practices to MisTap, TessPocket or TessMetrics.</p>
+</section>
+<section class="section" id="directory"><h2 class="section-title">Application privacy directory</h2>
+<ul><li><a href="/calma/privacy.html">Calma — Privacy Policy</a></li>
+<li><a href="/deskfit/privacy.html">DeskFit AI — Privacy Policy</a></li>
+<li><a href="/stackready/privacy.html">StackReady — Privacy Policy</a></li>
+<li><a href="/littlepath/privacy.html">LittlePath — Privacy Policy</a></li>
+<li><a href="/mistap/privacy.html">MisTap — Privacy Policy</a></li>
+<li><a href="/privacy.html#tesspocket">TessPocket — Privacy Policy</a></li>
+<li><a href="/tessmetrics/privacy/">TessMetrics — Privacy Policy</a></li>
+<li><a href="/privacy.html#numberpebble">NumberPebble — Coming Soon; release materials pending</a></li>
+</ul>
+</section>
+<section class="section">
+<h2 class="section-title">Local storage and app-specific processing</h2>
+<p>Calma stores wellness history locally and sends selected mood information for AI features. DeskFit AI stores workout history locally and offers local workouts as an alternative to optional AI generation. StackReady stores interview practice records and can synchronize them through Apple iCloud; interview text is processed for AI feedback. LittlePath stores child profiles and parenting records locally and can synchronize through iCloud; chosen AI personalization and weekly planning send profile context. See each policy for the actual fields and controls.</p>
+<p>MisTap stores gameplay state locally and uses Apple Game Center for leaderboards. TessMetrics stores credentials in the device Keychain and reports locally, connecting to Apple and its designated report storage rather than a tessbuild backend. Neither app uses the parenting or wellness AI workflow.</p>
+</section>
+<section class="section" id="ai-retention"><h2 class="section-title">AI providers, hosting and operational logs</h2>
+<p>Calma, DeskFit AI, StackReady and LittlePath route AI requests through AWS API Gateway and Lambda to Anthropic. Request content is described in each app policy. The inspected handlers do not maintain a server-side journal, interview history or child-profile database. This is different from saying that no infrastructure or provider retains any information. DeskFit’s optional generated exercise-library contributions have separate retention rules.</p>
+<p>Connection and operational metadata may be processed by AWS, including request timing, status and IP information where recorded by infrastructure. We have not verified a current automatic expiration period for every deployed log group, so we do not promise that all operational logs expire after a fixed number of days. These records and provider-held data are separate from local app history.</p>
+<p>Anthropic’s commercial API generally deletes inputs and outputs within 30 days, subject to agreements, service features, covered-model safety requirements, enforcement and legal exceptions. No organization-specific zero-retention agreement has been verified. Read <a href="https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data">Anthropic’s commercial retention policy</a>. Provider retention is separate from tessbuild’s storage.</p>
+</section>
+<section class="section">
+<h2 class="section-title">Website, support and third-party services</h2>
+<p>This website is hosted on GitHub Pages. Hosting providers may process IP addresses and request/security logs. If you email support, our mail service and tessbuild receive your address and the content you send to respond, investigate problems and meet legal obligations. Avoid sending private keys, financial documents, health details or child-identifying information. Ask us about deletion of support correspondence; we have not verified a fixed mailbox retention period.</p>
+<p>Read the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub privacy statement</a>, <a href="https://aws.amazon.com/privacy/">AWS privacy notice</a> and <a href="https://www.apple.com/legal/privacy/">Apple privacy policy</a>. No advertising or tracking scripts have been added to this site.</p>
+</section>
+<section class="section">
+<h2 class="section-title">Apple services, device backups and purchases</h2>
+<p>Apple services vary by app: App Store distribution and purchases, Game Center, Speech Recognition, optional Health writes, CloudKit synchronization, device authentication and notifications. Apple handles these services under its policies and your settings. Where offered, App Store purchases and refunds are handled by Apple; tessbuild does not receive payment-card details. Current live app listings are free; this policy does not create future purchase obligations.</p>
+<p>Device or computer backups may retain app data separately. iCloud synchronization is not the same as device backup. Manage Apple permissions, cloud copies, Health records and Game Center data separately from local deletion. Apple may also provide developer diagnostics depending on your sharing settings.</p>
+</section>
+<section class="section">
+<h2 class="section-title">Retention, deletion and your choices</h2>
+<p>Local records remain until removed through the app’s supported controls or app-container deletion, subject to each app’s history and integrity rules. Exported files, synchronized copies, backups and Keychain items can survive app deletion. Uninstalling does not erase every copy. Turning off a permission stops future use covered by that control; it does not recall requests already processed by providers.</p>
+<p>Manage permissions in the app and system settings; decline optional AI features where offered. Calma’s journal-note choice does not disable score-only requests. LittlePath and StackReady users can avoid AI actions, but a separate general AI consent switch has not been verified for their current releases. Contact <a href="mailto:support@tessbuild.com">support@tessbuild.com</a> for access, correction or deletion questions and applicable privacy rights.</p>
+</section>
       <div class="section" id="tesspocket">
         <h2 class="section-title">TessPocket</h2>
         <p>TessPocket is a free, offline-first personal-finance record keeper. No TessPocket account registration, email verification or bank login is required. It does not connect to banks, send payments, offer loans, use external AI, display advertising or offer subscriptions or in-app purchases.</p>
-        <p><strong>Local records and imports.</strong> Account names, balances, transactions, loan terms, payment evidence and revisions, budgets, schedules, savings goals and receipt records are stored in an encrypted local vault. You enter records or explicitly select supported statement and receipt files for local review. Importing a statement is not a live bank connection. Receipt text recognition runs on-device.</p>
+        <p><strong>Local records and imports.</strong> Account names, balances, transactions, loan terms, payment evidence and revisions, budgets, schedules, savings goals and receipt records are stored in an encrypted local vault. You enter records or explicitly select supported statement and receipt files for local review. Supported statement formats include CSV, TSV, selectable-text PDF and value-only XLSX, subject to import review and file limits. Scanned statement PDFs are not supported statement tables. Receipt review is separate. Importing a statement is not a live bank connection. Receipt text recognition runs on-device.</p>
         <p><strong>Device authentication and permissions.</strong> The operating system handles biometric or device-password authentication; TessPocket receives the result, not your biometric template or device password. Camera access is optional for receipt capture, photo/file access is user-selected, and local reminder notifications are optional. You can manage permissions in system settings and use independent record keeping without enabling local-network synchronization.</p>
         <p><strong>Optional device synchronization.</strong> If you pair compatible TessPocket devices, supported records transfer manually over an authenticated encrypted local-network connection. TessPocket does not use a developer-operated Internet relay. Discovery advertises an app/device service name on the local network. Each device keeps its own records; removing pairing does not erase existing copies. Compatibility, conflict and recovery safeguards may block unsafe synchronization.</p>
-        <p><strong>Encrypted backups and recovery.</strong> You can create a password-protected current-vault archive and choose where to export it. It covers the records and saved synchronization history at its creation time; later edits need another backup. Supported recovery verifies a separate vault and preserves the previous vault. The archive is not a whole-device backup and does not export all device Keychain or pairing credentials. Keep the archive and password separately: TessPocket does not save or recover a forgotten backup password. A verification receipt alone cannot restore records. TessPocket v2.3.3 supports standalone iPhone restoration of compatible schema-v20 archives; availability depends on the installed version. Restored vaults do not automatically merge or synchronize. Routine supported updates preserve existing records and do not require a restoration exercise.</p>
+        <p><strong>Encrypted backups and recovery.</strong> You can create a password-protected current-vault archive and choose where to export it. It covers the records and saved synchronization history at its creation time; later edits need another backup. Supported recovery verifies a separate vault and preserves the previous vault. The archive is not a whole-device backup and does not export all device Keychain or pairing credentials. Keep the archive and password separately: TessPocket does not save or recover a forgotten backup password. A verification receipt alone cannot restore records. Supported iPhone releases restore compatible encrypted archives directly on the device. Archive format, schema and installed-version compatibility checks apply; an unsupported or newer archive may be refused. Independent upgraded vaults can have additional pairing and Mac compatibility restrictions. Restored vaults do not automatically merge or synchronize. Routine supported updates preserve existing records and do not require a restoration exercise.</p>
         <p><strong>Exports and third parties.</strong> Reports such as CSV exports are not encrypted by TessPocket. Files providers, cloud drives, email applications and other destinations you choose may receive exported files under their own policies. Apple may process device backups, diagnostics, App Store or TestFlight feedback under its policies and your settings. Website hosting and mail services may process request, delivery and security logs. Do not send support backup passwords, encryption keys or unredacted financial documents.</p>
         <p><strong>Retention and your choices.</strong> Financial records remain in local vaults and copies you create. Revision history, retired records and recovery points may be retained for integrity; reset or unpairing is not an all-copy deletion guarantee. Use the supported data-management and recovery controls for your installed version. Delete exported or synchronized copies separately if appropriate. There is no TessPocket server account to delete. For questions about support correspondence or a deletion request, contact <a href="mailto:support@tessbuild.com">support@tessbuild.com</a>; do not include private vault contents.</p>
-        <p><a href="/tesspocket/">TessPocket product information and support</a></p>
+        <p>TessPocket is not a bank, lender, payment service or investment adviser. It records information and estimates; it does not execute financial transactions or give regulated financial advice.</p>
+<p><a href="/tesspocket/terms.html">TessPocket Terms of Use</a></p>
+<p><a href="/tesspocket/">TessPocket product information and support</a></p>
       </div>
-
-      <div class="section">
-        <h2 class="section-title">Children's Privacy</h2>
-        <p>Our apps are not directed at children under the age of 13. We do not knowingly collect personal information from children. If you believe a child has provided us with personal information, please contact us and we will take steps to delete it.</p>
-      </div>
-
-      <div class="section">
-        <h2 class="section-title">Changes to This Policy</h2>
-        <p>We may update this privacy policy from time to time. When we do, we will update the "Last updated" date at the top of this page. Continued use of our apps after changes constitutes acceptance of the updated policy.</p>
-      </div>
-
-      <div class="section">
-        <h2 class="section-title">Contact</h2>
-        <div class="contact-box">
-          <p>Questions about this privacy policy or how we handle data? Reach out — you'll get a reply from a real person.</p>
-          <p style="margin-top: 12px !important;">Email: <a href="mailto:support&#64;tessbuild.com">support&#64;tessbuild.com</a></p>
-        </div>
-      </div>
-
-    </div>
-  </div>
+<section class="section">
+<h2 class="section-title">TessMetrics</h2>
+<p>TessMetrics is Coming Soon. Use your own authorized App Store Connect Team API key with the Sales and Reports role. Never import an Admin key. The <a href="/tessmetrics/privacy/">dedicated policy</a> explains local credentials, Apple report downloads, designated AWS storage links, backups and deletion. There is no tessbuild-operated TessMetrics AWS backend.</p>
+</section>
+<section class="section" id="numberpebble"><h2 class="section-title">NumberPebble — Coming Soon</h2>
+<p>NumberPebble is upcoming. Its final release configuration, child-facing permissions, camera/equation processing, parental controls, retention and purchase disclosures must be confirmed before release. Dedicated final privacy and terms materials are not yet published. No release privacy guarantees are made by this directory entry.</p>
+</section>
+<section class="section">
+<h2 class="section-title">Children’s privacy</h2>
+<p>LittlePath is for authorized parents and caregivers and processes information about children as described in its policy. Adults should minimize identifying information. NumberPebble is an upcoming learning app whose release disclosures still require review. Calma, DeskFit AI and StackReady are not intended for children under 13; MisTap’s Apple-managed features are subject to Apple’s account and parental controls. A storefront age rating is not a privacy consent mechanism. Contact us if you believe child information was supplied without appropriate authorization. We do not make a portfolio-wide COPPA compliance claim.</p>
+</section>
+<section class="section">
+<h2 class="section-title">Security and international processing</h2>
+<p>We use operating-system protections and HTTPS for supported network requests. TessPocket’s encrypted vault and TessMetrics’ Keychain protections are described separately. No system guarantees absolute security. Providers may process information in the United States and other countries where they operate. We do not sell personal information or use it for cross-app advertising.</p>
+</section>
+<section class="section">
+<h2 class="section-title">Changes to this policy</h2>
+<p>We update the revision date when this policy changes substantively and provide additional notice where required. A policy update or continued use does not replace any separately required permission or consent.</p>
+</section>
+<section class="section">
+<h2 class="section-title">Contact</h2>
+<p><a href="mailto:support@tessbuild.com">support@tessbuild.com</a></p>
+</section>
+</div></main>
 
   <footer>
     <div class="wrap">
@@ -360,10 +357,11 @@
           <a href="terms.html">Terms of Service</a>
           <a href="mailto:support&#64;tessbuild.com">Contact</a>
         </div>
-        <span class="footer-copy">© 2026 tessbuild</span>
+        <span class="footer-copy">© 2027 tessbuild</span>
       </div>
     </div>
   </footer>
 
+<nav class="legal-directory" aria-label="Portfolio legal navigation"><a href="/">All apps</a><a href="/privacy.html#directory">Privacy Policy directory</a><a href="/terms.html">Terms of Use directory</a></nav>
 </body>
 </html>

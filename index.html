@@ -14,8 +14,8 @@
       --border:   rgba(255,255,255,0.07);
       --border2:  rgba(255,255,255,0.12);
       --text:     #f0efe8;
-      --muted:    rgba(240,239,232,0.4);
-      --muted2:   rgba(240,239,232,0.6);
+      --muted:    rgba(240,239,232,0.6);
+      --muted2:   rgba(240,239,232,0.65);
       --live:     #b8f5b0;
       --live-bg:  rgba(184,245,176,0.08);
       --soon:     rgba(240,239,232,0.55);
@@ -162,9 +162,12 @@
       margin-bottom: 40px;
     }
 
+    .apps > .wrap { max-width: 1200px; }
+
     .apps-grid {
       display: grid;
-      grid-template-columns: repeat(2, 1fr);
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      grid-auto-rows: 1fr;
       gap: 1px;
       background: var(--border);
       border: 1px solid var(--border);
@@ -178,6 +181,8 @@
       display: flex;
       flex-direction: column;
       gap: 20px;
+      min-width: 0;
+      overflow-wrap: anywhere;
       transition: background 0.2s;
       text-decoration: none;
       color: inherit;
@@ -224,11 +229,16 @@
       line-height: 1.5;
     }
 
+    a:focus-visible { outline: 3px solid #b8f5b0; outline-offset: -4px; }
+    .app-learn { text-align: right; margin-left: auto; }
+
     .app-footer {
       display: flex;
       align-items: center;
       justify-content: space-between;
       margin-top: auto;
+      gap: 12px;
+      flex-wrap: wrap;
     }
 
     .app-badge {
@@ -349,11 +359,19 @@
     }
 
     @media (max-width: 720px) {
-      .apps-grid { grid-template-columns: 1fr; }
+
       .about-inner { grid-template-columns: 1fr; gap: 32px; }
       .footer-inner { flex-direction: column; align-items: flex-start; }
       .hero { padding: 56px 0 64px; }
       .stats-strip { gap: 24px; flex-wrap: wrap; }
+    }
+
+    @media (min-width: 680px) and (max-width: 1023px) {
+      .apps-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+
+    @media (max-width: 679px) {
+      .apps-grid { grid-template-columns: minmax(0, 1fr); }
     }
 
     @media (max-width: 480px) {
@@ -540,7 +558,7 @@
           <a href="terms.html">Terms of Service</a>
           <a href="mailto:support&#64;tessbuild.com">Contact</a>
         </div>
-        <span class="footer-copy">© 2026 tessbuild</span>
+        <span class="footer-copy">© 2027 tessbuild</span>
       </div>
     </div>
   </footer>

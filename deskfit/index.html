@@ -776,7 +776,13 @@
       .footer-inner    { flex-direction: column; text-align: center; }
       .footer-links    { flex-wrap: wrap; justify-content: center; }
     }
+    @media (max-width: 360px) {
+      .hero h1, .cta-title { overflow-wrap: anywhere; }
+      .stats-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .stat-item { padding: 24px 12px; }
+    }
   </style>
+<link rel="stylesheet" href="/assets/legal.css" />
 </head>
 <body>
 
@@ -1030,7 +1036,7 @@
           <a href="privacy.html">Privacy Policy</a>
           <a href="terms.html">Terms of Service</a>
         </div>
-        <span class="footer-copy">© 2026 tessbuild · DeskFit AI</span>
+        <span class="footer-copy">© 2027 tessbuild · DeskFit AI</span>
       </div>
     </div>
   </footer>
@@ -1059,5 +1065,6 @@
     });
   </script>
 
+<nav class="legal-directory" aria-label="Portfolio legal navigation"><a href="/">All apps</a><a href="/privacy.html#directory">Privacy policies</a><a href="/terms.html">Terms of Use</a><a href="mailto:support@tessbuild.com">Support</a></nav>
 </body>
 </html>

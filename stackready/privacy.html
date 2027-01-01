@@ -70,76 +70,52 @@
     a { color: #4F46E5; text-decoration: none; }
     a:hover { text-decoration: underline; }
   </style>
+  <link rel="stylesheet" href="/assets/legal.css" />
 </head>
-<body>
+<body class="legal-page legal-light">
 
 <header>
   <h1>StackReady — Privacy Policy</h1>
-  <p>Your privacy is important to us. Here's exactly what we collect and why.</p>
-  <span class="badge">Last updated: July 2026</span>
+  <p>Local practice records, Apple services and optional AI requests.</p>
+  <span class="badge">Last updated: January 1, 2027</span>
 </header>
 
-<main>
-
-  <div class="highlight">
-    StackReady does not sell your data. We do not share your personal information with advertisers or third parties.
-  </div>
-
-  <section class="card">
-    <h2>1. Information We Collect</h2>
-    <p>StackReady collects minimal data necessary to provide the service:</p>
-    <ul>
-      <li><strong>Practice sessions</strong> — your questions, answers, scores, and session history are stored locally on your device using SwiftData.</li>
-      <li><strong>Voice input</strong> — when you use voice answers, audio is processed by Apple's Speech Recognition framework on-device. We do not store audio recordings.</li>
-    </ul>
-  </section>
-
-  <section class="card">
-    <h2>2. How We Use Your Data</h2>
-    <p>Your data is used solely to provide StackReady's features:</p>
-    <ul>
-      <li>Generating interview questions via the Claude AI API (Anthropic)</li>
-      <li>Grading your answers and providing feedback</li>
-      <li>Displaying your progress history and score trends</li>
-    </ul>
-    <p>Your answers are sent to our secure backend API, which forwards them to Anthropic's Claude API for processing. Anthropic's privacy policy applies to this data. Visit <a href="https://www.anthropic.com/privacy" target="_blank">anthropic.com/privacy</a> for details.</p>
-  </section>
-
-  <section class="card">
-    <h2>3. Data Storage</h2>
-    <p>All session history, scores, and preferences are stored <strong>locally on your device</strong>. We do not operate servers that store your personal data. Deleting the app removes all locally stored data.</p>
-  </section>
-
-  <section class="card">
-    <h2>4. Third-Party Services</h2>
-    <ul>
-      <li><strong>Anthropic Claude API</strong> — processes your interview questions and answers to generate AI responses. <a href="https://www.anthropic.com/privacy" target="_blank">Privacy Policy</a></li>
-      <li><strong>Apple Speech Recognition</strong> — transcribes voice answers on-device. <a href="https://www.apple.com/legal/privacy/" target="_blank">Privacy Policy</a></li>
-      <li><strong>AWS API Gateway & Lambda</strong> — our backend infrastructure for securely routing AI requests. <a href="https://aws.amazon.com/privacy/" target="_blank">Privacy Policy</a></li>
-    </ul>
-  </section>
-
-  <section class="card">
-    <h2>5. Children's Privacy</h2>
-    <p>StackReady is not directed at children under 13. We do not knowingly collect data from children under 13 years of age.</p>
-  </section>
-
-  <section class="card">
-    <h2>6. Changes to This Policy</h2>
-    <p>We may update this policy from time to time. Any changes will be posted on this page with an updated date. Continued use of the app after changes constitutes acceptance of the new policy.</p>
-  </section>
-
-  <section class="card">
-    <h2>7. Contact</h2>
-    <p>If you have questions about this privacy policy, contact us at:<br/>
-    <a href="mailto:support@tessbuild.com">support@tessbuild.com</a></p>
-  </section>
-
+<main><section>
+<h2>Local practice records and iCloud</h2>
+<p>StackReady is an interview-practice app by tessbuild. It saves practice sessions, questions, typed or transcribed answers, scores, feedback, study notes and preferences using Apple storage. Its current source configures a private CloudKit store when available, with a local fallback. Practice records may therefore synchronize through your Apple iCloud account; they are not guaranteed to stay on one device. Manage StackReady’s iCloud access through Apple settings.</p>
+</section>
+<section>
+<h2>Voice and text answers</h2>
+<p>Voice input uses Apple’s Speech Recognition framework after permission. The app passes audio buffers for transcription and does not save an audio-recording file in the inspected workflow. Recognition is not forced to run on-device, so Apple may process audio online depending on device, language and service availability. The resulting transcript becomes an editable text answer. Microphone and Speech Recognition permissions are separate from permission to send text for AI grading; you can revoke system permissions or use typed input. Audio is not part of the inspected tessbuild AI request payload.</p>
+</section>
+<section>
+<h2>Information transmitted for AI</h2>
+<p>Requests go over HTTPS through tessbuild’s AWS API Gateway/Lambda backend to Anthropic. Question generation sends the selected role, difficulty and prior question text used to avoid repeats. Grading sends the question, answer text, role and difficulty. Study-note generation sends selected session questions, answers, scores and grades with role and difficulty. Voice answers become text before this AI step. Do not include confidential employer material, passwords, private keys or sensitive personal information in any answer.</p>
+<p>AI processing provides practice questions, feedback and study notes. You can avoid generating or grading online content and review saved material instead. A separate in-app general AI consent or withdrawal switch has not been verified for the current release; do not assume revoking microphone access stops AI processing of typed answers.</p>
+</section>
+<section>
+<h2>Backend, provider retention and security</h2>
+<p>The inspected request handlers do not maintain a server-side practice-history database or explicitly log interview prompts. AWS infrastructure can process operational and connection metadata. Current deployed log retention has not been verified; we do not promise immediate deletion or zero retention. See <a href="/privacy.html#ai-retention">provider retention and operational processing</a> and the <a href="https://www.apple.com/legal/privacy/">Apple privacy policy</a> for Apple services. StackReady does not sell data or use advertising or cross-app tracking SDKs. No method of storage or transmission is completely secure.</p>
+</section>
+<section>
+<h2>Deletion, exports and choices</h2>
+<p>Settings → Delete All Data removes saved practice sessions, questions and study notes from the active store. CloudKit changes depend on Apple synchronization and connectivity. Other devices, backups and exported or shared cards may retain copies; manage them separately. Uninstalling does not recall requests already sent to providers. No tessbuild account is required, so there is no tessbuild account history to recover or delete. Contact <a href="mailto:support@tessbuild.com">support@tessbuild.com</a> about support correspondence or privacy requests.</p>
+</section>
+<section>
+<h2>Purchases and children</h2>
+<p>The current App Store release is free. No active paid feature or subscription requirement is stated here. StackReady is intended for interview preparation and is not directed at children under 13. An Apple age rating does not itself authorize submission of child data.</p>
+</section>
+<section>
+<h2>Changes and contact</h2>
+<p>We update the revision date for substantive changes and provide additional notice where required. Continued use does not replace any separately required privacy consent.</p>
+<p><a href="mailto:support@tessbuild.com">support@tessbuild.com</a></p>
+</section>
 </main>
 
 <footer>
-  &copy; 2026 tessbuild · <a href="terms.html">Terms of Use</a>
+  &copy; 2027 tessbuild · <a href="terms.html">Terms of Use</a>
 </footer>
 
+<nav class="legal-directory" aria-label="Portfolio legal navigation"><a href="/">All apps</a><a href="/privacy.html#directory">Privacy Policy directory</a><a href="/terms.html">Terms of Use directory</a></nav>
 </body>
 </html>

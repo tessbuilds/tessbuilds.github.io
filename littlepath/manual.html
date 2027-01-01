@@ -379,6 +379,7 @@
       nav { padding: 20px 0; }
     }
   </style>
+<link rel="stylesheet" href="/assets/legal.css" />
 </head>
 <body>
 
@@ -678,7 +679,7 @@
         <div class="section-num">07 — Child mode</div>
         <h2 class="section-heading">Hand the screen to your child safely.</h2>
         <div class="section-body">
-          <p>Child mode shows a simplified, child-friendly view of today's planned activities. When you hand the device to your child, they see large activity cards with pictures and simple instructions — not the full parent interface.</p>
+          <p>Child mode shows the selected profile’s name and a simplified, child-friendly view of today’s planned activities. It can display steps personalized earlier by an adult, and completion records may sync through iCloud. The inspected child screens do not initiate AI requests; exiting Child Mode is not an adult-authentication check. Adults should supervise access. Child mode shows a simplified view of today’s planned activities. When you hand the device to your child, they see large activity cards with pictures and simple instructions — not the full parent interface.</p>
           <p>To activate: tap the <strong>"Hand to [child's name]"</strong> button on the Today tab. To exit: tap the X in the top right corner.</p>
         </div>
 
@@ -725,7 +726,7 @@
 
         <div class="info-card note">
           <div class="info-label">Privacy</div>
-          <div class="info-body">Your data is stored in your personal iCloud account — not on tessbuild servers. Anthropic's servers are only contacted when you use AI personalization, and only the minimum necessary information is sent. No data is sold or shared with third parties.</div>
+          <div class="info-body">Profiles and records are stored locally and may sync through your private iCloud account. AI personalization and AI weekly planning send child-profile context through tessbuild’s AWS backend to Anthropic. These are third-party transfers, with separate retention. Read the <a href="privacy.html">Privacy Policy</a> for exact fields, controls and deletion limits.</div>
         </div>
       </div>
 
@@ -747,7 +748,7 @@
 
           <div class="faq-item">
             <div class="faq-q">Is my child's data private?</div>
-            <div class="faq-a">Yes. Your data is stored on your device and in your personal iCloud account. tessbuild does not have access to your child's profile, behavior logs, or any personal data. The only data that leaves your device is when you use AI personalization — and only the minimum necessary information is sent to Anthropic's API.</div>
+            <div class="faq-a">Yes. Your data is stored on your device and in your personal iCloud account. Chosen AI personalization and AI weekly planning send the child’s entered name, age and relevant profile/schedule context through tessbuild’s AWS service to Anthropic. CloudKit also transfers synchronized records to Apple. Avoid AI actions if you do not want those transfers; see the <a href="privacy.html">Privacy Policy</a>.</div>
           </div>
 
           <div class="faq-item">
@@ -757,7 +758,7 @@
 
           <div class="faq-item">
             <div class="faq-q">I switched to a new iPhone. How do I get my data back?</div>
-            <div class="faq-a">Sign into the same Apple ID on your new device and install LittlePath. Your data syncs automatically via iCloud — profiles, behavior logs, and planner history should all appear within a few minutes.</div>
+            <div class="faq-a">Sign into the same Apple ID on your new device and install LittlePath. If iCloud access is enabled and synchronization succeeds, profiles, behavior logs and planner history can become available. Timing is not guaranteed. Check the same Apple account and LittlePath’s iCloud access; do not delete the old copy before confirming the new one.</div>
           </div>
 
           <div class="faq-item">
@@ -791,10 +792,11 @@
           <a href="terms.html">Terms of Service</a>
           <a href="mailto:support&#64;tessbuild.com">Contact</a>
         </div>
-        <span class="footer-copy">© 2026 tessbuild</span>
+        <span class="footer-copy">© 2027 tessbuild</span>
       </div>
     </div>
   </footer>
 
+<nav class="legal-directory" aria-label="Portfolio legal navigation"><a href="/">All apps</a><a href="/privacy.html#directory">Privacy policies</a><a href="/terms.html">Terms of Use</a><a href="mailto:support@tessbuild.com">Support</a></nav>
 </body>
 </html>

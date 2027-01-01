@@ -160,8 +160,9 @@
                 color: var(--muted);
             }
         </style>
-    </head>
-    <body>
+      <link rel="stylesheet" href="/assets/legal.css" />
+</head>
+    <body class="legal-page legal-dark">
         <nav>
             <a href="index.html" class="nav-logo">Calma</a>
             <a href="index.html" class="nav-back">← Back</a>
@@ -171,7 +172,7 @@
             <p class="eyebrow">Legal</p>
             <h1>Privacy Policy</h1>
             <p class="updated">
-                Last updated: November 4, 2026 &nbsp;·&nbsp; tessbuild
+                Last updated: January 1, 2027 &nbsp;·&nbsp; tessbuild
             </p>
 
             <div class="highlight-box">
@@ -225,7 +226,7 @@
                 <li><strong>Journal prompts:</strong> the selected mood score</li>
                 <li><strong>Breathing recommendations:</strong> the latest mood score</li>
                 <li><strong>Coping suggestions:</strong> the current mood score and, only if allowed, the current journal note</li>
-                <li><strong>Insights:</strong> recent mood scores and their dates, and, only if allowed, journal notes within the Insights window</li>
+                <li><strong>Insights:</strong> recent mood scores and their dates, and, only if allowed, journal notes within the seven-day Insights window</li>
             </ul>
             <p>
                 Calma may prefetch a score-only breathing recommendation to
@@ -243,7 +244,7 @@
                 <li>Mood history outside the data needed for the requested feature</li>
             </ul>
 
-            <h2>4. How information is used</h2>
+            <p>Mood scores and journal text can reveal health and other sensitive information even without your name. No Apple Health records are included in the inspected AI payloads. The Insights request is limited to the recent seven-day window; it is not a transfer of your complete journal history. Use Settings → Journal Notes for AI to allow or withdraw note sharing. Score-only AI requests, including breathing prefetch, can still occur when note sharing is off. A general switch disabling all AI requests has not been verified.</p><p>Coping checks for crisis-related language on the device before its AI request. If detected, that path shows local resources instead of sending the note for coping generation. This is not emergency monitoring and does not mean that the separate Insights feature filters all crisis-related notes.</p><h2>4. How information is used</h2>
             <p>Information processed by Calma is used only to:</p>
             <ul>
                 <li>Provide mood tracking, journaling, breathing, coping, and Insights features</li>
@@ -304,10 +305,7 @@
             <p>
                 Infrastructure providers process connection and operational metadata
                 to deliver and secure requests. Calma's AI handlers do not explicitly
-                log prompt or response content, and API Gateway access logging is
-                disabled. The shared AWS Lambda operational log group currently has
-                no automatic expiration configured. This does not mean that journal
-                contents are intentionally logged.
+                log prompt or response content, but a current deployed access-log configuration and automatic expiration period have not been independently verified for this website review. We therefore make no fixed operational-log deletion promise. This does not mean journal contents are intentionally logged.
             </p>
             <p>
                 Deleting local data or turning off journal sharing does not recall
@@ -318,7 +316,7 @@
                 information. Avoid entering information you do not want processed.
             </p>
 
-            <h2>8. Security and international processing</h2>
+            <p>Device backups, exported share cards and copies you send through another app may remain after local deletion. Manage these copies and Apple backup settings separately. Deleting local history does not cancel an older Apple subscription. Current Calma 2.0 features are free; earlier subscriptions must be managed through Apple.</p><h2>8. Security and international processing</h2>
             <p>
                 Calma uses encrypted HTTPS connections for network requests and
                 limits the information included in each AI request. No method of
@@ -353,8 +351,7 @@
             <p>
                 If we make changes to this privacy policy, we will update the
                 "last updated" date at the top of this page. We encourage you to
-                review this page periodically. Continued use of the app after
-                changes constitutes acceptance of the updated policy.
+                review this page periodically. This update does not replace any separately required privacy consent.
             </p>
 
             <h2>12. Contact</h2>
@@ -379,7 +376,8 @@
                 <a href="privacy.html">Privacy Policy</a>
                 <a href="terms.html">Terms of Use</a>
             </div>
-            <span class="footer-copy">© 2026 tessbuild</span>
+            <span class="footer-copy">© 2027 tessbuild</span>
         </footer>
-    </body>
+    <nav class="legal-directory" aria-label="Portfolio legal navigation"><a href="/">All apps</a><a href="/privacy.html#directory">Privacy Policy directory</a><a href="/terms.html">Terms of Use directory</a><a href="/calma/">Product &amp; Support</a></nav>
+</body>
 </html>

@@ -423,8 +423,9 @@
                 border-radius: 3px;
             }
         </style>
-    </head>
-    <body>
+      <link rel="stylesheet" href="/assets/legal.css" />
+</head>
+    <body class="legal-page legal-dark">
         <nav>
             <div class="wrap">
                 <a href="/" class="logo-name">tessbuild</a>
@@ -451,7 +452,7 @@
                 <div class="hero-meta">
                     <div class="meta-item">
                         <div class="meta-dot"></div>
-                        Effective: November 5, 2026
+                        Effective: January 1, 2027
                     </div>
                     <div class="meta-item">
                         <div
@@ -489,8 +490,7 @@
                     <div class="section-number">01</div>
                     <h2>Data We Collect</h2>
                     <p>
-                        DeskFit AI is a local-first app. The vast majority of
-                        your data never leaves your device.
+                        DeskFit AI stores workout history and profile information locally. Selected preferences are transmitted for AI workouts only as described below.
                     </p>
                     <div class="highlight highlight-green">
                         <p>
@@ -524,7 +524,7 @@
                         <li>Fitness level, goal, and energy level</li>
                         <li>Selected focus areas and time of day</li>
                         <li>Work setup, pain points, and fitness background</li>
-                        <li>Recently used exercise names, to provide variety</li>
+                        <li>Recently used exercise names, to provide variety; a bundled exercise catalog and contribution-choice flag</li>
                     </ul>
                     <p>
                         Your name, email address, complete workout history,
@@ -601,7 +601,7 @@
                         <li>Fitness level, goal, and energy level</li>
                         <li>Focus areas and time of day</li>
                         <li>Work setup, pain points, and fitness background</li>
-                        <li>Recently used exercise names</li>
+                        <li>Recently used exercise names; a bundled exercise catalog and contribution-choice flag</li>
                     </ul>
                     <p>
                         If you decline, DeskFit creates a local workout on your
@@ -720,8 +720,7 @@
                         not require an account or maintain a DeskFit workout
                         history for you. Workout-generation requests and
                         preferences are processed only to generate the requested
-                        workout and are not retained by DeskFit after the request
-                        is completed.
+                        workout. The inspected workout handler does not write requests to a workout-history database. Infrastructure logs and provider retention are separate; see the operational processing note below.
                     </p>
                     <p>
                         If you enable "Improve Exercise Library," anonymous
@@ -739,7 +738,7 @@
                         records are removed through AWS's asynchronous expiry process.
                         Turning off contributions stops future collection but does
                         not remove previously contributed, unlinked content.
-                    </p>
+                    </p><p>AWS processes request and connection metadata to operate the service. The inspected workout implementation emits timing, output-token counts and outcome information, without explicitly logging the workout prompt. Current deployed logging settings and expiration have not been independently verified in this review; no fixed operational-log expiry is promised. Read <a href="/privacy.html#ai-retention">provider retention and operational processing</a>. The previously disclosed candidate-expiry schedule is separate from operational logs; deletion by AWS is asynchronous, not immediate.</p>
                 </div>
 
                 <div class="section" id="children">
@@ -831,8 +830,7 @@
                     <p style="margin-top: 24px">
                         We may update this Privacy Policy from time to time.
                         Changes will be reflected with a new effective date at
-                        the top of this page. Continued use of DeskFit AI after
-                        changes constitutes acceptance of the updated policy.
+                        the top of this page. Changes do not replace your separate choices about AI, library contributions, notifications or Apple Health.
                     </p>
                 </div>
             </div>
@@ -846,10 +844,11 @@
                     <a href="terms.html">Terms of Service</a>
                 </div>
                 <p class="footer-copy">
-                    © 2026 tessbuild · DeskFit AI · All rights reserved
+                    © 2027 tessbuild · DeskFit AI · All rights reserved
                 </p>
             </div>
         </footer>
 
+<nav class="legal-directory" aria-label="Portfolio legal navigation"><a href="/">All apps</a><a href="/privacy.html#directory">Privacy Policy directory</a><a href="/terms.html">Terms of Use directory</a><a href="/deskfit/">Product &amp; Support</a></nav>
 </body>
 </html>

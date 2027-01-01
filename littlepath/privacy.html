@@ -59,93 +59,59 @@
     .footer-copy { font-size: 11px; color: var(--muted); }
     @media (max-width: 600px) { nav { padding: 16px 20px; } main { padding: 120px 20px 80px; } h1 { font-size: 38px; } footer { padding: 28px 20px; } }
   </style>
+  <link rel="stylesheet" href="/assets/legal.css" />
 </head>
-<body>
+<body class="legal-page legal-dark">
 
 <nav>
   <a href="/" class="nav-logo">tessbuild</a>
   <a href="/" class="nav-back">← Back</a>
 </nav>
 
-<main>
-  <p class="eyebrow">LittlePath · Legal</p>
-  <h1>Privacy Policy</h1>
-  <p class="updated">Last updated: July 2026 &nbsp;·&nbsp; tessbuild</p>
-
-  <div class="highlight-box">
-    <p>📋 <strong>Plain English:</strong> LittlePath stores all data on your device only. We don't collect personal information, create accounts, or sell your data. AI personalization sends minimal profile details to generate a response — nothing is stored on our servers. You're always in control.</p>
-  </div>
-
-  <h2>1. Who we are</h2>
-  <p>LittlePath is developed and operated by tessbuild. Questions? Email us at <a href="mailto:support@tessbuild.com">support@tessbuild.com</a>.</p>
-
-  <h2>2. What data we collect</h2>
-  <p><strong>Stored locally on your device only:</strong></p>
-  <ul>
-    <li>Child's first name, birth date, and avatar colour you choose</li>
-    <li>Developmental preferences set during onboarding (temperament, energy level, sensory notes, parenting approach)</li>
-    <li>Family schedule (school days, nap schedule)</li>
-    <li>Behavior log entries — timestamps and behavior types you record</li>
-    <li>Activity completion history and enjoyment ratings</li>
-    <li>Weekly planner slots you create</li>
-  </ul>
-  <p><strong>Sent to our server only when you use AI personalization (not stored):</strong></p>
-  <ul>
-    <li>Child's first name, approximate age, temperament, and energy level</li>
-    <li>The behavior script or activity being personalized</li>
-    <li>Used solely to generate the response — not logged, stored, or used for any other purpose</li>
-  </ul>
-  <p><strong>We do not collect:</strong></p>
-  <ul>
-    <li>Email addresses, phone numbers, or contact information</li>
-    <li>Device identifiers, advertising IDs, or usage analytics</li>
-    <li>Photos, location, microphone, or camera data</li>
-    <li>Crash reports or behavioral analytics</li>
-  </ul>
-
-  <h2>3. Children's privacy (COPPA)</h2>
-  <div class="teal-box">
-    <p>🌱 <strong>LittlePath is a tool for parents.</strong> The app is operated by parents and caregivers on behalf of their children. Children do not directly interact with any data collection systems, and we do not knowingly collect personal information from children under 13.</p>
-  </div>
-  <p>All child profile data is entered by a parent or guardian and stored exclusively on that parent's device. This data is never transmitted to us except in limited, transient AI personalization requests — and only the minimum necessary (first name, age range, temperament) is sent, never full names or birth dates.</p>
-  <p>If you believe we have inadvertently collected information from a child under 13 without parental consent, contact us at <a href="mailto:support@tessbuild.com">support@tessbuild.com</a> and we will delete it promptly.</p>
-
-  <h2>4. How we use data</h2>
-  <p>All locally stored data is used solely to provide app functionality:</p>
-  <ul>
-    <li>Child profile details power the behavior script ranking algorithm and activity recommendations</li>
-    <li>Behavior logs improve script rankings for your specific child over time</li>
-    <li>Planner data populates your weekly view</li>
-  </ul>
-  <p>We do not use any data for advertising, marketing, profiling, or sale to third parties. There are no ads in LittlePath.</p>
-
-  <h2>5. AI personalization</h2>
-  <p>When you tap "Personalize for [name]", your request is sent to our AWS Lambda server, which forwards it to Anthropic's Claude API. The request contains your child's first name, approximate age, temperament, and the content being personalized.</p>
-  <p>Neither we nor Anthropic store this data after the response is returned. The response is displayed in the app and saved to your device only if you keep it. Anthropic's privacy policy is available at <a href="https://www.anthropic.com/privacy" target="_blank" rel="noopener">anthropic.com/privacy</a>.</p>
-  <p>AI personalization is optional. LittlePath's other features remain available if you choose not to use it.</p>
-
-  <h2>6. App availability</h2>
-  <p>LittlePath is currently available as a free app with no active subscriptions or in-app purchases. If paid features are introduced in the future, we will clearly disclose their terms before purchase and update this policy where necessary. Any future payments offered through the App Store would be processed by Apple; we would not receive, process, or store your payment-card information.</p>
-
-  <h2>7. Data sharing</h2>
-  <p>We do not sell, rent, or share your personal data with any third parties for commercial purposes. The only external service that receives any data is Anthropic's Claude API, and only when you explicitly use AI personalization.</p>
-
-  <h2>8. Data deletion</h2>
-  <p>All your data lives on your device. You can delete it at any time by:</p>
-  <ul>
-    <li>Deleting individual profiles within the app (Settings → Profile → Delete)</li>
-    <li>Deleting the app from your device, which removes all locally stored data</li>
-  </ul>
-  <p>Because we store no data on our servers, there is nothing for us to delete remotely. Questions? Email <a href="mailto:support@tessbuild.com">support@tessbuild.com</a>.</p>
-
-  <h2>9. Security</h2>
-  <p>Data stored on your device is protected by iOS's built-in encryption and app sandboxing. AI personalization requests are transmitted over HTTPS with per-app authentication keys.</p>
-
-  <h2>10. Changes to this policy</h2>
-  <p>If we make material changes, we will update the "last updated" date above. Continued use of the app after changes constitutes acceptance of the updated policy.</p>
-
-  <h2>11. Contact</h2>
-  <p>Questions? Email us at <a href="mailto:support@tessbuild.com">support@tessbuild.com</a>. We'll respond within 48 hours.</p>
+<main><div class="eyebrow">LittlePath · Legal</div><h1>Privacy Policy</h1><p class="updated">Last updated: January 1, 2027 · tessbuild</p>
+<section>
+<h2>Who uses LittlePath</h2>
+<p>LittlePath is a parenting-support app operated by tessbuild for authorized parents and caregivers. Adults create and manage child profiles and supervise Child Mode. It is not a medical or developmental assessment service. Contact <a href="mailto:support@tessbuild.com">support@tessbuild.com</a>.</p>
+</section>
+<section>
+<h2>Local records and Apple synchronization</h2>
+<p>The app stores a child’s entered name, birth date, avatar colour, developmental preferences, temperament, energy level, sensory flags, parenting approach, school and nap schedules, behavior logs and notes, feedback, activity completions and weekly planner records. These power local ranking, planning and progress views.</p>
+<p>LittlePath’s store uses automatic CloudKit synchronization when Apple iCloud is available and permitted. Profiles, behavior records, activity completions and planner records can be copied to your private iCloud account and compatible devices. It is not an exclusively on-device store. Manage LittlePath access in Apple’s iCloud settings; no separate in-app sync toggle has been verified. Disabling access does not automatically erase existing cloud or device copies.</p>
+</section>
+<section>
+<h2>AI personalization and exact request contents</h2>
+<ul><li><strong>Behavior-script personalization:</strong> entered child name, displayed age and developmental stage, temperament, energy level, whether today is a school day, current high-fatigue-window status, and the selected script.</li>
+<li><strong>Activity adaptation:</strong> entered child name, displayed age and developmental stage, temperament and its description, energy level, selected sensory flags, activity title and original activity steps.</li>
+<li><strong>AI weekly planning:</strong> entered child name, displayed age, temperament, energy level, school days, nap schedule, parenting approach, recently used activity identifiers from the prior two weeks, and available activity identifiers, titles, durations, energy labels and tags.</li>
+</ul>
+<p>These prompts go over HTTPS through tessbuild’s AWS API Gateway/Lambda service to Anthropic’s Claude API. The inspected prompt builders do not insert the raw birth-date field or the full behavior-note history. Displayed age is derived from birth date and can be more specific than an age range. Name and child context are still personal information; do not assume these requests are anonymous.</p>
+</section>
+<section>
+<h2>Adult authorization and AI choices</h2>
+<p>Only use child information you are authorized to manage. AI calls follow personalization or AI-plan actions; local scripts, activity guidance and manual planning remain available without these actions. Separate general AI permission and withdrawal settings, or a verified parental-consent gate before every AI route, have not been established for the current release. Do not assume the child interface or a storefront age rating supplies legal parental authorization. To avoid these transfers, do not use AI personalization or AI weekly planning.</p>
+<p>Use a nickname instead of a real name and enter only necessary context. Avoid identifying details, diagnoses or sensitive information you do not want a service provider to process.</p>
+</section>
+<section>
+<h2>Child Mode</h2>
+<p>Child Mode shows the selected profile’s name, today’s planned activity cards, step instructions and completion/enjoyment interactions; it can display steps personalized earlier by an adult. The inspected child screens do not initiate AI personalization. Completion records can still synchronize through CloudKit. Child Mode’s exit control is not proof of adult identity and is not a guarantee that a child cannot reach adult features. Adults should supervise access.</p>
+</section>
+<section>
+<h2>Retention and service providers</h2>
+<p>The inspected parenting AI handler forwards the prompt and returns a response without maintaining a child-profile database. That does not guarantee zero infrastructure or provider retention. Read <a href="/privacy.html#ai-retention">provider retention and operational processing</a>. Anthropic is not promised to delete information immediately after answering. No organization-specific zero-retention agreement has been verified. AWS and Apple process information under their applicable terms; see <a href="https://aws.amazon.com/privacy/">AWS</a> and <a href="https://www.apple.com/legal/privacy/">Apple</a>.</p>
+</section>
+<section>
+<h2>Deletion, backups and permissions</h2>
+<p>Use profile deletion or Settings → Delete all data to remove records from the active store. Current source deletes associated behavior logs, activity completions and planner slots with a profile. Deletion propagation to iCloud and other devices depends on Apple synchronization; older installed builds may differ. Backups and separately shared copies may remain. Uninstalling is not all-copy deletion and cannot recall AI requests. Manage notifications and iCloud access through Apple settings. No camera, microphone or location access is needed for the inspected parenting features. Contact support if a copy persists or you need help with a deletion request.</p>
+</section>
+<section>
+<h2>Pricing, support and children’s privacy</h2>
+<p>The current App Store release is free. Apple may still handle historical purchase records or product queries; no future purchase is authorized by this policy. LittlePath has no tessbuild account, advertising or tracking SDKs in the inspected implementation. Support correspondence is handled as explained in the <a href="/privacy.html">shared policy</a>.</p>
+<p>This app handles information about children supplied by adults. We do not declare COPPA compliance. If you believe information was supplied without appropriate authorization, contact <a href="mailto:support@tessbuild.com">support@tessbuild.com</a> so we can investigate applicable deletion and access options.</p>
+</section>
+<section>
+<h2>Security and changes</h2>
+<p>Operating-system storage protections and HTTPS help protect information, but cannot guarantee absolute security. Apple, AWS and Anthropic may process information outside your country. We update the revision date for substantive changes and provide additional notice where required. Continued use does not replace any separately required privacy consent.</p>
+</section>
 </main>
 
 <footer>
@@ -154,8 +120,9 @@
     <a href="privacy.html">Privacy Policy</a>
     <a href="terms.html">Terms of Use</a>
   </div>
-  <span class="footer-copy">© 2026 tessbuild</span>
+  <span class="footer-copy">© 2027 tessbuild</span>
 </footer>
 
+<nav class="legal-directory" aria-label="Portfolio legal navigation"><a href="/">All apps</a><a href="/privacy.html#directory">Privacy Policy directory</a><a href="/terms.html">Terms of Use directory</a><a href="/littlepath/">Product &amp; Support</a><a href="/littlepath/manual.html">User manual</a></nav>
 </body>
 </html>

@@ -1,2 +1,5 @@
 # Private internal documentation
 /docs/
+
+# Local Finder metadata
+.DS_Store

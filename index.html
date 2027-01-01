@@ -4,6 +4,7 @@
   <meta name="p:domain_verify" content="9194de7e1a32d8661f4da27ea9785cc1"/>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" href="/assets/tessbuild-mark.svg" type="image/svg+xml" />
   <title>tessbuild - iOS Apps</title>
   <meta name="description" content="Thoughtful independent iPhone apps for wellbeing, movement, career growth, parenting, play, and personal finance. No ads. Just useful software built for everyday life." />
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=DM+Mono:wght@300;400;500&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
@@ -187,7 +188,7 @@
       text-decoration: none;
       color: inherit;
     }
-    a.app-card:hover { background: #161619; }
+
 
     .app-icon {
       width: 56px;
@@ -230,16 +231,30 @@
     }
 
     a:focus-visible { outline: 3px solid #b8f5b0; outline-offset: -4px; }
-    .app-learn { text-align: right; margin-left: auto; }
+
 
     .app-footer {
       display: flex;
-      align-items: center;
-      justify-content: space-between;
+      flex-direction: column;
+      align-items: flex-start;
       margin-top: auto;
-      gap: 12px;
-      flex-wrap: wrap;
+      gap: 16px;
     }
+
+    .app-actions { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; width: 100%; }
+    .app-actions-single { grid-template-columns: 1fr; }
+    .app-button {
+      display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+      min-height: 44px; padding: 10px 8px; border: 1px solid #646466; border-radius: 8px;
+      color: var(--text); font-size: .78rem; font-weight: 500; line-height: 1.4;
+      text-decoration: none; text-align: center;
+      transition: background .2s, border-color .2s;
+    }
+    .app-button:hover { background: #232327; border-color: #b0b2b6; }
+    .app-button-store { background: var(--text); border-color: var(--text); color: var(--bg); }
+    .app-button-store:hover { background: #dcdcd4; border-color: #dcdcd4; }
+    .app-button:focus-visible { outline-offset: 3px; }
+
 
     .app-badge {
       display: inline-flex;
@@ -275,12 +290,6 @@
       border: 1px solid var(--border2);
     }
 
-    .app-learn {
-      font-size: 0.75rem;
-      color: var(--muted);
-      font-family: 'DM Mono', monospace;
-      letter-spacing: 0.04em;
-    }
 
     @keyframes blink { 0%,100%{opacity:1} 50%{opacity:0.3} }
 
@@ -350,7 +359,7 @@
 
     .footer-copy {
       font-size: 0.75rem;
-      color: rgba(240,239,232,0.2);
+      color: #b0b2b6;
     }
 
     @keyframes fadeUp {
@@ -413,117 +422,142 @@
 
   <section class="apps">
     <div class="wrap">
-      <div class="section-label">Apps</div>
+      <h2 class="section-label">Apps</h2>
       <div class="apps-grid">
 
         <!-- Calma -->
-        <a href="https://apps.apple.com/us/app/calma-mood-breathing/id6760365372" class="app-card" target="_blank" rel="noopener">
+        <article class="app-card" aria-labelledby="app-calma">
           <div class="app-icon">
             <img src="assets/calma-icon.png" alt="Calma" />
           </div>
           <div class="app-meta">
-            <div class="app-name">Calma</div>
+            <h3 class="app-name" id="app-calma">Calma</h3>
             <div class="app-desc">Mood tracking and guided breathing for stressful days. Log how you feel, spot emotional patterns, and breathe through the hard moments.</div>
           </div>
           <div class="app-footer">
             <span class="app-badge badge-live">Live on App Store</span>
-            <span class="app-learn">↗ Download</span>
+            <div class="app-actions">
+              <a href="/calma/" class="app-button" aria-label="Learn more about Calma">Learn More</a>
+              <a href="https://apps.apple.com/us/app/calma-mood-breathing/id6760365372" class="app-button app-button-store" target="_blank" rel="noopener" aria-label="Calma on the App Store (opens in a new tab)">App Store <span aria-hidden="true">↗</span></a>
+            </div>
           </div>
-        </a>
+        </article>
 
         <!-- DeskFit AI -->
-        <a href="https://apps.apple.com/us/app/deskfit-ai/id6760520390" class="app-card" target="_blank" rel="noopener">
+        <article class="app-card" aria-labelledby="app-deskfit">
           <div class="app-icon">
             <img src="assets/deskfit-icon.png" alt="DeskFit AI" />
           </div>
           <div class="app-meta">
-            <div class="app-name">DeskFit AI</div>
+            <h3 class="app-name" id="app-deskfit">DeskFit AI</h3>
             <div class="app-desc">AI-generated desk workouts for people who sit all day. No equipment, no gym. Short routines that fit into a real workday.</div>
           </div>
           <div class="app-footer">
             <span class="app-badge badge-live">Live on App Store</span>
-            <span class="app-learn">↗ Download</span>
+            <div class="app-actions">
+              <a href="/deskfit/" class="app-button" aria-label="Learn more about DeskFit AI">Learn More</a>
+              <a href="https://apps.apple.com/us/app/deskfit-ai/id6760520390" class="app-button app-button-store" target="_blank" rel="noopener" aria-label="DeskFit AI on the App Store (opens in a new tab)">App Store <span aria-hidden="true">↗</span></a>
+            </div>
           </div>
-        </a>
+        </article>
 
         <!-- StackReady -->
-        <a href="https://apps.apple.com/us/app/stackready-interview-practice/id6760689462" class="app-card" target="_blank" rel="noopener">
+        <article class="app-card" aria-labelledby="app-stackready">
           <div class="app-icon">
             <img src="assets/stackready-icon.png" alt="StackReady" />
           </div>
           <div class="app-meta">
-            <div class="app-name">StackReady</div>
+            <h3 class="app-name" id="app-stackready">StackReady</h3>
             <div class="app-desc">AI-powered interview practice for software engineers. Practice real questions, get clear feedback, and feel more prepared before the big interview.</div>
           </div>
           <div class="app-footer">
             <span class="app-badge badge-live">Live on App Store</span>
-            <span class="app-learn">↗ Download</span>
+            <div class="app-actions">
+              <a href="/stackready/" class="app-button" aria-label="Learn more about StackReady">Learn More</a>
+              <a href="https://apps.apple.com/us/app/stackready-interview-practice/id6760689462" class="app-button app-button-store" target="_blank" rel="noopener" aria-label="StackReady on the App Store (opens in a new tab)">App Store <span aria-hidden="true">↗</span></a>
+            </div>
           </div>
-        </a>
+        </article>
 
         <!-- LittlePath -->
-        <a href="https://apps.apple.com/us/app/littlepath/id6761305309" class="app-card" target="_blank" rel="noopener">
+        <article class="app-card" aria-labelledby="app-littlepath">
           <div class="app-icon">
             <img src="assets/littlepath-icon.png" alt="LittlePath" />
           </div>
           <div class="app-meta">
-            <div class="app-name">LittlePath</div>
+            <h3 class="app-name" id="app-littlepath">LittlePath</h3>
             <div class="app-desc">Calm parenting scripts and simple activities personalized for your child. Built for tantrums, transitions, routines, and the hard moments parents face every day.</div>
           </div>
           <div class="app-footer">
             <span class="app-badge badge-live">Live on App Store</span>
-            <span class="app-learn">↗ Download</span>
+            <div class="app-actions">
+              <a href="/littlepath/" class="app-button" aria-label="Learn more about LittlePath">Learn More</a>
+              <a href="https://apps.apple.com/us/app/littlepath/id6761305309" class="app-button app-button-store" target="_blank" rel="noopener" aria-label="LittlePath on the App Store (opens in a new tab)">App Store <span aria-hidden="true">↗</span></a>
+            </div>
           </div>
-        </a>
+        </article>
 
         <!-- MisTap -->
-        <a href="https://apps.apple.com/us/app/mistap/id6766124128" class="app-card" target="_blank" rel="noopener">
+        <article class="app-card" aria-labelledby="app-mistap">
           <div class="app-icon">
             <img src="assets/mistap-icon.png" alt="MisTap" />
           </div>
           <div class="app-meta">
-            <div class="app-name">MisTap</div>
+            <h3 class="app-name" id="app-mistap">MisTap</h3>
             <div class="app-desc">A reaction game where one wrong tap ends your run. Three modes, streak armor that saves you once, and a Daily Challenge with the same seed worldwide.</div>
           </div>
           <div class="app-footer">
             <span class="app-badge badge-live">Live on App Store</span>
-            <span class="app-learn">↗ Download</span>
+            <div class="app-actions">
+              <a href="/mistap/" class="app-button" aria-label="Learn more about MisTap">Learn More</a>
+              <a href="https://apps.apple.com/us/app/mistap/id6766124128" class="app-button app-button-store" target="_blank" rel="noopener" aria-label="MisTap on the App Store (opens in a new tab)">App Store <span aria-hidden="true">↗</span></a>
+            </div>
           </div>
-        </a>
+        </article>
 
         <!-- TessPocket -->
-        <a href="/tesspocket/" class="app-card">
+        <article class="app-card" aria-labelledby="app-tesspocket">
           <div class="app-icon"><img src="assets/tesspocket-icon.png" alt="TessPocket" width="56" height="56" /></div>
-          <div class="app-meta"><div class="app-name">TessPocket</div><div class="app-desc">Offline-first personal finance. Record accounts, cards and loans, review local statements, and protect your records with encrypted backups. No bank login required.</div></div>
-          <div class="app-footer"><span class="app-badge badge-soon">iPhone release in preparation</span><span class="app-learn">Details &amp; support</span></div>
-        </a>
+          <div class="app-meta"><h3 class="app-name" id="app-tesspocket">TessPocket</h3><div class="app-desc">Offline-first personal finance. Record accounts, cards and loans, review local statements, and protect your records with encrypted backups. No bank login required.</div></div>
+          <div class="app-footer">
+            <span class="app-badge badge-soon">iPhone release in preparation</span>
+            <div class="app-actions app-actions-single">
+              <a href="/tesspocket/" class="app-button" aria-label="Learn more about TessPocket">Learn More</a>
+            </div>
+          </div>
+        </article>
 
         <!-- TessMetrics -->
-        <a href="/tessmetrics/" class="app-card">
+        <article class="app-card" aria-labelledby="app-tessmetrics">
           <div class="app-icon">
             <img src="tessmetrics/icon.png" alt="TessMetrics" width="56" height="56" />
           </div>
           <div class="app-meta">
-            <div class="app-name">TessMetrics</div>
+            <h3 class="app-name" id="app-tessmetrics">TessMetrics</h3>
             <div class="app-desc">Private App Store analytics. Track downloads, sales and app performance directly from Apple, with your data stored on your iPhone.</div>
           </div>
           <div class="app-footer">
             <span class="app-badge badge-soon">Coming Soon</span>
-            <span class="app-learn">Details &amp; Support</span>
+            <div class="app-actions app-actions-single">
+              <a href="/tessmetrics/" class="app-button" aria-label="Learn more about TessMetrics">Learn More</a>
+            </div>
           </div>
-        </a>
+        </article>
 
         <!-- NumberPebble -->
-        <article class="app-card">
+        <article class="app-card" aria-labelledby="app-numberpebble">
           <div class="app-icon">
-            <img src="assets/numberpebble-icon.png" alt="" width="56" height="56" />
+            <img src="assets/numberpebble-icon.png" alt="NumberPebble app icon" width="56" height="56" />
           </div>
           <div class="app-meta">
-            <div class="app-name">NumberPebble</div>
+            <h3 class="app-name" id="app-numberpebble">NumberPebble</h3>
             <div class="app-desc">Math, step by step. Practice multiplication and division, predict the next move in pre-algebra, or see how to solve an equation you type, paste, or photograph.</div>
           </div>
           <div class="app-footer">
             <span class="app-badge badge-soon">Coming soon</span>
+            <div class="app-actions app-actions-single">
+              <a href="/numberpebble/" class="app-button" aria-label="Learn more about NumberPebble">Learn More</a>
+            </div>
           </div>
         </article>
 

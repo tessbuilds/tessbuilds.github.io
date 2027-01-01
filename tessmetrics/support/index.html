@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TessMetrics support | tessbuild</title>
+  <meta name="description" content="Help with TessMetrics: connecting your key, missing days, differences from App Store Connect, and deleting your data." />
+  <link rel="canonical" href="https://tessbuild.com/tessmetrics/support/" />
+  <link rel="icon" href="../icon.png" />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=DM+Mono:wght@300;400;500&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link href="../style.css" rel="stylesheet" />
+</head>
+<body>
+  <div class="wrap"><nav aria-label="Main"><a href="/" class="nav-logo">tessbuild</a><a href="../" class="nav-back">TessMetrics</a></nav></div>
+  <header class="page-header"><div class="wrap">
+    <div class="page-eyebrow">TessMetrics</div>
+    <h1 class="page-title">Support</h1>
+    <p class="page-meta">Real replies from a real person.</p>
+  </div></header>
+  <main class="content"><div class="wrap">
+<section class="section"><h2 class="section-title">Contact us</h2>
+<p>Email <a href="mailto:support@tessbuild.com">support@tessbuild.com</a> with your app version, iPhone model, iOS version and what happened. Hide private numbers in screenshots. Never send us your .p8 key file.</p>
+</section>
+<section class="section"><h2 class="section-title">Connect your account</h2>
+<h3>How do I create the key?</h3>
+<ol>
+<li>Sign in to <a href="https://appstoreconnect.apple.com/">App Store Connect</a> as an Account Holder or Admin.
+</li>
+<li>Open Users and Access, then Integrations.
+</li>
+<li>Choose Team Keys, then Generate API Key or +.
+</li>
+<li>Name the key TessMetrics and give it only the Sales and Reports role.
+</li>
+<li>Generate the key and download the .p8 file. Apple lets you download it once.
+</li>
+<li>Add the file to TessMetrics with your Key ID, Issuer ID and vendor number.
+</li></ol>
+<p>Never import an Admin key. TessMetrics doesn't need one.</p>
+<h3>Where is my vendor number?</h3>
+<p>In App Store Connect, open Reports. The number is at the top left, below your legal name.</p>
+<h3>I see "Request Access" instead</h3>
+<p>The Account Holder may need to request API access first. Apple reviews that request.</p>
+<h3>My key isn't accepted</h3>
+<p>Check that it is a Team key with the Sales and Reports role, and that the Key ID, Issuer ID and vendor number belong to the same account. If the key was revoked, create a new one and replace it in TessMetrics.</p>
+</section>
+<section class="section"><h2 class="section-title">Understand your numbers</h2>
+<h3>Why is a day missing?</h3>
+<p>Apple may not have published that report yet, or may no longer offer it. TessMetrics marks the day as unavailable instead of showing zero. Sync again later to check for newer reports.</p>
+<h3>Why do my numbers differ from App Store Connect?</h3>
+<p>Sales report days follow Pacific Time. Check that App Store Connect uses the same time zone and dates, and that you are comparing first downloads with first downloads. Recent days may still change.</p>
+<h3>How far back can I go?</h3>
+<p>Apple offers daily sales reports for about one year. Reports you have already saved stay on your iPhone until you erase them.</p>
+</section>
+<section class="section"><h2 class="section-title">Manage your data</h2>
+<h3>How do I delete my key or reports?</h3>
+<p>Open More in TessMetrics. Use Connection status, then Delete credentials, to remove your key. Use Sales sync, then Erase sales and analytics data, to remove saved reports. Apple may no longer offer older reports, so you might not be able to download them again.</p>
+<h3>What should I do before deleting the app?</h3>
+<p>Delete your key in TessMetrics first. iOS can keep Keychain items after an app is deleted.</p>
+<h3>I lost my iPhone</h3>
+<p>Sign in to App Store Connect on another device and revoke the key under Users and Access, Integrations. Then create a new key for your next iPhone.</p>
+</section>
+  </div></main>
+  <footer><div class="wrap"><div class="footer-inner"><a href="/" class="footer-logo">tessbuild</a><div class="footer-links"><a href="../support/">Support</a><a href="../privacy/">Privacy policy</a><a href="../terms/">Terms of Use</a></div><span class="footer-copy">© 2027 tessbuild</span></div></div></footer>
+</body>
+</html>

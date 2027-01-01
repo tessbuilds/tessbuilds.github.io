@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TessMetrics privacy policy | tessbuild</title>
+  <meta name="description" content="How TessMetrics stores your App Store Connect key and reports, where it connects, and how to delete your data." />
+  <link rel="canonical" href="https://tessbuild.com/tessmetrics/privacy/" />
+  <link rel="icon" href="../icon.png" />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=DM+Mono:wght@300;400;500&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link href="../style.css" rel="stylesheet" />
+</head>
+<body>
+  <div class="wrap"><nav aria-label="Main"><a href="/" class="nav-logo">tessbuild</a><a href="../" class="nav-back">TessMetrics</a></nav></div>
+  <header class="page-header"><div class="wrap">
+    <div class="page-eyebrow">TessMetrics</div>
+    <h1 class="page-title">Privacy policy</h1>
+    <p class="page-meta">Last updated: <time datetime="2027-01-01">January 1, 2027</time></p>
+  </div></header>
+  <main class="content"><div class="wrap">
+<section class="section">
+<p>TessMetrics shows App Store sales and downloads for your own apps. It is made by tessbuild. Your key and your reports are stored on your iPhone. They are never sent to us.</p>
+</section>
+<section class="section"><h2 class="section-title">What we collect</h2>
+<p>TessMetrics does not directly collect or transmit your personal information, App Store Connect credentials, or reports to tessbuild. The app has no tessbuild account, advertising, tracking, or third-party analytics SDKs. We do not operate a server that receives your credentials or reports.</p>
+</section>
+<section class="section"><h2 class="section-title">What is stored on your iPhone</h2>
+<ul>
+<li><strong>Your App Store Connect key.</strong> The private key, Key ID, Issuer ID and vendor number are kept in the iPhone's Keychain. They are not synced through iCloud Keychain, and a device backup can't move them to another iPhone. If you change iPhones, you need to add your key again.
+<p>TessMetrics requires you to provide your own App Store Connect Team API key. Only use credentials for accounts you own or are authorized to access. We recommend using a restricted Sales and Reports key rather than an Admin key.</p>
+</li>
+<li><strong>Your reports.</strong> The app saves the reports it downloads from Apple, the numbers in them, and a history of its syncs. Sales reports cover your apps and in-app purchases, downloads, prices, proceeds, currencies, countries and device types. Analytics reports, when available, also cover how often your apps were seen and where people found them. The reports don't contain your customers' names or contact details.
+</li>
+<li><strong>App details.</strong> The app saves a few technical values, such as a random code that links your reports to your vendor number without writing the number in the report files.
+</li></ul>
+<p>The app uses this information only to download your reports and show your numbers.</p>
+</section>
+<section class="section"><h2 class="section-title">Where the app connects</h2>
+<ul>
+<li><strong>Apple's App Store Connect service.</strong> To ask for your reports, the app sends a short-lived token signed with your key, along with your vendor number. Your private key itself is never sent.
+</li>
+<li><strong>Apple's report file storage.</strong> For App Store analytics reports, Apple may provide temporary download links hosted on its designated report storage infrastructure, including Amazon Web Services. TessMetrics uses these links to download reports without transmitting your App Store Connect private key or API authorization token to the storage provider.
+</li></ul>
+<p>As with any internet connection, Apple and Amazon can see your IP address. <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a> covers how Apple handles information, and the <a href="https://aws.amazon.com/privacy/">AWS privacy notice</a> covers Amazon Web Services.</p>
+</section>
+<section class="section"><h2 class="section-title">Face ID and passcode</h2>
+<p>TessMetrics uses Face ID, Touch ID or your device passcode to unlock your data. iOS does the check and tells the app only whether it succeeded. The app never receives your face, fingerprint or passcode.</p>
+</section>
+<section class="section"><h2 class="section-title">iPhone backups</h2>
+<p>Your saved reports may be included in your iPhone's iCloud or computer backups, depending on your device settings and the app's storage configuration. Those backups are controlled by you and Apple. We can't access them.</p>
+</section>
+<section class="section"><h2 class="section-title">How long data is kept and how to delete it</h2>
+<p>Your data stays on your iPhone until you delete it. You can:</p>
+<ul>
+<li><strong>Delete your key</strong> with Delete credentials, under Connection status. Your saved reports stay.
+</li>
+<li><strong>Erase your reports</strong> with Erase sales and analytics data, under Sales sync. This erases the reports for the account you are using. Your key stays.
+</li>
+<li><strong>Delete the app.</strong> This removes the saved reports. iOS can keep Keychain items after an app is deleted, so delete your key in TessMetrics first.
+</li></ul>
+<p>Older iPhone backups may still contain erased reports. Deleting your key from the app doesn't cancel it with Apple. To cancel it, revoke it in App Store Connect under Users and Access, Integrations.</p>
+</section>
+<section class="section"><h2 class="section-title">Information you or Apple may send us</h2>
+<ul>
+<li>If you email us, we receive your email address and whatever you include. We use it only to reply and fix problems. You can ask us to delete it. Please never send us your key file.
+</li>
+<li>If you have chosen to share analytics with app developers in your iPhone's settings, Apple may give us crash reports and usage statistics for TessMetrics. You can turn this off in Settings, under Privacy &amp; Security, Analytics &amp; Improvements.
+</li></ul>
+<p>We don't sell your information or share it for advertising.</p>
+</section>
+<section class="section"><h2 class="section-title">Children</h2>
+<p>TessMetrics is made for app developers. It is not directed at children under 13, and we don't knowingly collect information from them.</p>
+</section>
+<section class="section"><h2 class="section-title">Changes to this policy</h2>
+<p>If the app starts handling information differently, we will update this page and the date at the top before or when that version is released.</p>
+</section>
+<section class="section"><h2 class="section-title">Contact</h2>
+<p>Questions about privacy? Email <a href="mailto:support@tessbuild.com">support@tessbuild.com</a>.</p>
+</section>
+  </div></main>
+  <footer><div class="wrap"><div class="footer-inner"><a href="/" class="footer-logo">tessbuild</a><div class="footer-links"><a href="../support/">Support</a><a href="../privacy/">Privacy policy</a><a href="../terms/">Terms of Use</a></div><span class="footer-copy">© 2027 tessbuild</span></div></div></footer>
+</body>
+</html>
